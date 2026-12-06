@@ -1,0 +1,9 @@
+Altitude            : 500 km (orbital period 94.5 min)
+Pass duration       : 443 s above 10 deg
+Slant range         : 500 - 1697 km
+Channel loss        : 21.6 dB (zenith) - 36.8 dB (horizon)
+QBER                : 1.01 % - 1.46 %
+Peak secure key rate: 79.9 kbit/s
+Secure key per pass : 12.20 Mbit
+Without Eve : sent 200000, detected 1957, sifted 996, QBER 1.2 %  -> secure, keep the key
+With Eve    : sent 200000, detected 2047, sifted 1046, QBER 25.4 %  -> ABORT - eavesdropper detected
